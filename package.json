@@ -1,0 +1,20 @@
+{
+  "name": "daily-debrief-telegram",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "now": "node index.js --now"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.102.0",
+    "dotenv": "^17.4.2",
+    "node-cron": "^4.2.1",
+    "node-fetch": "^3.3.2"
+  },
+  "type": "commonjs"
+}
